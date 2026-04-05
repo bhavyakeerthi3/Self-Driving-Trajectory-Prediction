@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────
+# Self-Driving Trajectory Prediction
+# Requirements
+# ──────────────────────────────────────────────
+
+# Core data & numerics
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+
+# Deep Learning — TensorFlow (LSTM model)
+tensorflow>=2.13
+
+# Deep Learning — PyTorch (Transformer model)
+# Install the CPU-only build; for GPU use the appropriate CUDA wheel from pytorch.org
+torch>=2.0
+torchvision>=0.15
+
+# Visualisation
+matplotlib>=3.7
+
+# Jupyter (optional, for running the notebook)
+jupyter>=1.0
+ipykernel>=6.0
+
+# Utilities
+tqdm>=4.65
